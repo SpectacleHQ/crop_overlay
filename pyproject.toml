@@ -1,0 +1,14 @@
+[project]
+name = "crop-overlay"
+version = "0.1.0"
+description = "图片切割覆盖工具 — 从源图框选区域，叠加到目标图上并导出合成结果"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "pillow>=12.2.0",
+]
+
+[dependency-groups]
+dev = [
+    "pyinstaller>=6.20.0",
+]
